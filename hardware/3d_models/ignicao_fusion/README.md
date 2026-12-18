@@ -27,6 +27,16 @@ A fonte é Arial Black de 6 mm, com traço de 1,2 a 1,5 mm. No modelo, o logo e
   mesa. Imprima os corpos `Logo` e `Letras` deitados, na cor que quiser, e cole
   em cima.
 
+## Carregador da bateria do ESP
+
+O módulo carregador (28 × 17,5 mm) fica em pé dentro do berço das 18650, na
+faixa entre a parede da frente do berço e a primeira célula (x ≈ 147–175 mm).
+Ele encaixa em uma ranhura no piso e se apoia em dois apoios atrás. Os
+componentes ficam virados para o furo Ø6 da parede do berço, por onde saem os
+fios. Um ponto de cola quente segura a placa. Corte rente os terminais da placa
+principal que ficam por cima dele: o topo do módulo fica cerca de 2 mm abaixo
+dela.
+
 ## Folgas e fixação
 
 - Abas das tampas: 0,2 mm por lado em relação à parede e às colunas.
