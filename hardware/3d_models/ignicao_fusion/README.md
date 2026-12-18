@@ -30,10 +30,13 @@ A fonte é Arial Black de 6 mm, com traço de 1,2 a 1,5 mm. No modelo, o logo e
 ## Bateria e carregador do ESP
 
 - **Baterias:** duas 18650 em paralelo (1S), deitadas ao longo do comprimento,
-  lado a lado no vão central do berço (x 138,7–176,4). Sobra cerca de 0,5 mm
-  entre elas e 0,2 mm até as travas.
+  lado a lado no vão central do berço. O vão mede 43,2 × 75 mm (x 135,1–178,3,
+  y −177 a −101,9). Com células de 65 mm, sobram 2,2 mm de cada lado, 2 mm entre
+  elas e 5 mm em cada ponta, o que dá para célula com proteção (até uns 69 mm) e
+  para os contatos. Por cima ficam a 0,2 mm das travas. Os fios saem por um furo
+  Ø6 na parede da frente do berço.
 - **Carregador (TP4056 USB-C com proteção, 28 × 17,5 mm):** fica em pé na baia
-  direita do berço (x 177,9–191,1), ao longo do comprimento. Encaixa em uma
+  direita do berço (x 179,9–191,1), ao longo do comprimento. Encaixa em uma
   ranhura de 2 mm no piso e se apoia em dois apoios. Os componentes ficam virados
   para a parede do berço, e os fios saem por um furo Ø6 nessa parede. O topo do
   módulo fica cerca de 2 mm abaixo da placa principal e 0,7 mm abaixo das travas.
