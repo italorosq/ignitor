@@ -18,10 +18,10 @@ A fonte é Arial Black de 6 mm, com traço de 1,2 a 1,5 mm. No modelo, o logo e
 "conexão" estão em branco e "ARM" em vermelho.
 
 - **Troca de cor por camada (um filamento só):** a chapa da tampa termina em
-  z = 11,0 mm. Ponha a troca de filamento (M600 ou pausa) no começo da camada de
-  11,0 mm. Assim há uma troca só e quase nada é purgado.
+  z = 6,0 mm. Ponha a troca de filamento (M600 ou pausa) no começo da camada de
+  6,0 mm. Assim há uma troca só e quase nada é purgado.
 - **Suporte:** a tampa precisa ir com o topo para cima. Por isso a parte de baixo
-  da chapa (cerca de 130 cm², de 3 a 8 mm acima da mesa) precisa de suporte. Use
+  da chapa (cerca de 130 cm², 3 mm acima da mesa) precisa de suporte. Use
   suporte em árvore.
 - **Alternativa sem suporte:** imprima o corpo `Tampa A` sozinho, com o topo na
   mesa. Imprima os corpos `Logo` e `Letras` deitados, na cor que quiser, e cole
@@ -42,6 +42,14 @@ A fonte é Arial Black de 6 mm, com traço de 1,2 a 1,5 mm. No modelo, o logo e
   módulo fica cerca de 2 mm abaixo da placa principal e 0,7 mm abaixo das travas.
   Um ponto de cola quente segura a placa.
 - Ligue as células em B+/B− e a carga (boost de 5 V) em OUT+/OUT−.
+
+## USB de debug
+
+A abertura fica na parede de trás, em frente ao micro-USB do ESP32 DevKit V1:
+13 × 11 mm, centro em x 163,75 e z de 34 a 45 no modelo. A altura considera o
+DevKit em soquete, com a placa dele 11,5 mm acima da placa principal, como no
+modelo do KiCad. O conector fica cerca de 10 mm para dentro da face externa, e
+por isso a abertura deixa passar o corpo do plugue (até 11 × 8 mm).
 
 ## Folgas e fixação
 
