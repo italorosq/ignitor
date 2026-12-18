@@ -9,6 +9,8 @@ Subpastas:
 - `atuador/` — atuador 36:1 para NEMA 17 (planetaria helicoidal 2 estagios +
   rolamento de esferas 6 mm). Fonte em `openscad/atuador.scad`; ver
   `atuador/README.md`.
+- `ignicao_fusion/` — STEP da caixa de ignicao feita no Fusion 360 (base, tampas,
+  clipe da antena e travas), prontos para imprimir. Ver `ignicao_fusion/README.md`.
 - `comando/` — **legado**: STEP com envelope de ~200 mm; nao corresponde a placa
   de 75 mm. Nao imprimir.
 - `ignicao/` — **legado**: STEP/3MF com envelope de ~200–390 mm; nao corresponde
