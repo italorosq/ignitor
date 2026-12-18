@@ -27,15 +27,18 @@ A fonte é Arial Black de 6 mm, com traço de 1,2 a 1,5 mm. No modelo, o logo e
   mesa. Imprima os corpos `Logo` e `Letras` deitados, na cor que quiser, e cole
   em cima.
 
-## Carregador da bateria do ESP
+## Bateria e carregador do ESP
 
-O módulo carregador (28 × 17,5 mm) fica em pé dentro do berço das 18650, na
-faixa entre a parede da frente do berço e a primeira célula (x ≈ 147–175 mm).
-Ele encaixa em uma ranhura no piso e se apoia em dois apoios atrás. Os
-componentes ficam virados para o furo Ø6 da parede do berço, por onde saem os
-fios. Um ponto de cola quente segura a placa. Corte rente os terminais da placa
-principal que ficam por cima dele: o topo do módulo fica cerca de 2 mm abaixo
-dela.
+- **Baterias:** duas 18650 em paralelo (1S), deitadas ao longo do comprimento,
+  lado a lado no vão central do berço (x 138,7–176,4). Sobra cerca de 0,5 mm
+  entre elas e 0,2 mm até as travas.
+- **Carregador (TP4056 USB-C com proteção, 28 × 17,5 mm):** fica em pé na baia
+  direita do berço (x 177,9–191,1), ao longo do comprimento. Encaixa em uma
+  ranhura de 2 mm no piso e se apoia em dois apoios. Os componentes ficam virados
+  para a parede do berço, e os fios saem por um furo Ø6 nessa parede. O topo do
+  módulo fica cerca de 2 mm abaixo da placa principal e 0,7 mm abaixo das travas.
+  Um ponto de cola quente segura a placa.
+- Ligue as células em B+/B− e a carga (boost de 5 V) em OUT+/OUT−.
 
 ## Folgas e fixação
 
